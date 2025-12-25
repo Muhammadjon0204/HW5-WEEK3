@@ -40,4 +40,15 @@ public bool removeCources(string cource)
         return true;
     }    
 
+public void GetInfoCources()
+    {
+        System.Console.WriteLine();
+        System.Console.WriteLine("=======Teacher's added Cource========");
+        System.Console.WriteLine();
+        foreach (var cource in cources)
+        {
+            System.Console.WriteLine($"Teacher added the {cource} cource");
+        }
+    }
+
 }

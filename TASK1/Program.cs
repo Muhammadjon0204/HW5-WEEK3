@@ -20,3 +20,4 @@ System.Console.WriteLine($"{teacher.ToString()}");
 teacher.addCource("Matematika");
 teacher.addCource("Chemistry");
 teacher.removeCources("Physics");
+teacher.GetInfoCources();
