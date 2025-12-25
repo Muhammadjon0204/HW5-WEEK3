@@ -3,10 +3,18 @@ using TASKS;
 
 System.Console.WriteLine("=====In the Last Week=====");
 int[] LastWeekCount = BirdCount.LastWeek();
-Console.WriteLine(string.Join(", ", LastWeekCount));
+
+for (int i = 0; i < LastWeekCount.Count(); i++)
+{
+    System.Console.Write($"{LastWeekCount[i]}");
+    if (i < LastWeekCount.Count()-1)
+    {
+        System.Console.Write(", ");
+    }
+}
 
 System.Console.WriteLine();
-int[] birdsPerDay = { 2, 5, 0, 7, 4, 1 };
+int[] birdsPerDay = {  2, 5, 0, 7, 4, 1 };
 var birdCount = new BirdCount(birdsPerDay);
 System.Console.WriteLine("===============This Week===============");
 for (int i = 0; i < birdsPerDay.Count() - 1; i++)

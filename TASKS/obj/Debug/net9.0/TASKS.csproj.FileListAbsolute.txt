@@ -12,3 +12,4 @@ C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASKS\obj\Debug\net9.0\refint\TASKS.d
 C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASKS\obj\Debug\net9.0\TASKS.pdb
 C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASKS\obj\Debug\net9.0\TASKS.genruntimeconfig.cache
 C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASKS\obj\Debug\net9.0\ref\TASKS.dll
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASKS\obj\Debug\net9.0\TASKS.sourcelink.json
