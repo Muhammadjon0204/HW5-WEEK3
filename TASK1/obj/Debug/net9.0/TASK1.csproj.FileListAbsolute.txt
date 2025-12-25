@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\bin\Debug\net9.0\TASK1.exe
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\bin\Debug\net9.0\TASK1.deps.json
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\bin\Debug\net9.0\TASK1.runtimeconfig.json
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\bin\Debug\net9.0\TASK1.dll
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\bin\Debug\net9.0\TASK1.pdb
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.AssemblyInfo.cs
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.dll
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\refint\TASK1.dll
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.pdb
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\TASK1.genruntimeconfig.cache
+C:\Users\user\Desktop\CSHARP\week3\day5\hw\TASK1\obj\Debug\net9.0\ref\TASK1.dll
